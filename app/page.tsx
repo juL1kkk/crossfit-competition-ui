@@ -682,8 +682,8 @@ export default function CrossfitCompetitionMockup() {
   const [mode, setMode] = useState<ViewMode>("public");
 
   return (
-    <div className="min-h-screen bg-black text-white">
-      <div className="bg-[radial-gradient(circle_at_top_right,rgba(249,115,22,0.22),transparent_28%),radial-gradient(circle_at_top_left,rgba(239,68,68,0.16),transparent_24%),linear-gradient(to_bottom,#09090b,#000)]">
+    <div className="min-h-screen bg-[#f6f7fb] text-slate-900">
+      <div className="bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.10),transparent_30%),radial-gradient(circle_at_top_left,rgba(14,165,233,0.10),transparent_24%),linear-gradient(to_bottom,#f8fafc,#eef4ff)]">
         {mode === "public" && <PublicHeader onNavigate={setPublicView} />}
 
         <main className="mx-auto flex max-w-7xl flex-col gap-10 px-4 py-6 md:px-6 md:py-10">
